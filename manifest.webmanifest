@@ -1,0 +1,21 @@
+{
+  "name": "أرشفة الكتب — كلية التربية الأساسية",
+  "short_name": "أرشفة الكتب",
+  "description": "بوابة أرشفة الكتب الإدارية ومتابعتها — كلية التربية الأساسية، الجامعة المستنصرية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d4f5c",
+  "theme_color": "#0d4f5c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

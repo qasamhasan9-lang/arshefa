@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أرشفة الكتب — كلية التربية الأساسية</title>
+<meta name="theme-color" content="#0d4f5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أرشفة الكتب">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  html, body { margin: 0; height: 100%; background: #0d4f5c; overflow: hidden; }
+  #app { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; background: #f3f5f9; }
+  #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: #0d4f5c; color: #fff; font-family: Tahoma, Arial, sans-serif; transition: opacity .4s; z-index: 2; }
+  #splash img { width: 120px; height: 120px; border-radius: 50%; background: #fff; padding: 4px; }
+  #splash b { margin-top: 16px; font-size: 20px; }
+  #splash small { margin-top: 6px; opacity: .8; }
+  #splash.hide { opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="splash">
+  <img src="icon-192.png" alt="">
+  <b>بوابة أرشفة الكتب</b>
+  <small>الجامعة المستنصرية · كلية التربية الأساسية</small>
+</div>
+<iframe id="app" title="بوابة أرشفة الكتب" allow="camera; clipboard-write"
+  src="https://script.google.com/macros/s/AKfycbx8gOP68tVxQQoDRBUiaiV5aSoYEzfBGyx8ALR7m3qSWtBjzL4cL13W5xytpcJZE2zU/exec"></iframe>
+<script>
+  var hide = function () { document.getElementById('splash').classList.add('hide'); };
+  document.getElementById('app').addEventListener('load', function () { setTimeout(hide, 600); });
+  setTimeout(hide, 8000);
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script>
+</body>
+</html>
